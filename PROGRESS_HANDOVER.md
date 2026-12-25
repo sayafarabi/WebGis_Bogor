@@ -1,6 +1,6 @@
 # WebGIS Kota Bogor — Laporan Progress & Handover
 
-**Pengembang:** Riya Ratnasari (NPM: `065124028`)  
+**Pengembang:** Rafi Achmad Farabi (NPM: `065124091`)  
 **Program Studi:** S1 Ilmu Komputer — FMIPA Universitas Pakuan  
 **Referensi:** `SIG - #12 WebGIS` (`Sq_MNmF452Y`) & `P10 Sistem Informasi Geografis - WebGIS.pptx` (Slides 1–64, Hasil Akhir)  
 **Status Keseluruhan:** **SELESAI 100% (Phase 1–5 terverifikasi lokal & live di GitHub Pages)**
@@ -58,12 +58,12 @@ Pemilihan titik diambil dari `data/analysis/titik_potensial_video_union_distance
 
 ### Phase 4 & 5 — Integrasi WebGIS ("Hasil Akhir") & GitHub Pages
 - **Step 20–27**:
-  - `webgis/index.html`: Hero, sensor, 3 kartu Titik Pemantauan dengan foto lokal, koordinat live ThingSpeak, reverse-geocoding Nominatim aman, tombol Google Maps, peta lokasi Universitas Pakuan, dan footer atas nama Riya Ratnasari (`065124028`).
+  - `webgis/index.html`: Hero, sensor, 3 kartu Titik Pemantauan dengan foto lokal, koordinat live ThingSpeak, reverse-geocoding Nominatim aman, tombol Google Maps, peta lokasi Universitas Pakuan, dan footer atas nama Rafi Achmad Farabi (`065124091`).
   - `webgis/maps.html` + `webgis/script.js` + `webgis/style.css` + `webgis/js/thingspeak-config.js`:
     - Peta Google Satellite default (plus Esri Satellite & OpenStreetMap pada Layer Control), 68 kelurahan `administrasi_kota_bogor`, 3 polygon `radius_pemantauan` berwarna dingin/normal/hangat (Biru/Hijau/Oranye) dengan label `°C` putih di tengah lingkaran yang diperbarui tiap 10 detik dari ThingSpeak.
     - Popup menampilkan nama titik, kelurahan, kecamatan, jarak ke jalan, suhu, kelembaban, koordinat, dan foto stasiun.
     - Panel statistik ("Lihat Statistik" / "Tutup Statistik") menampilkan jam live Indonesia, koordinat, tipe lokasi, alamat Nominatim, nilai live suhu & kelembaban, dan 6 iframe grafik ThingSpeak publik (suhu & kelembaban per titik).
-  - `webgis/about.html`: Solo developer profile hanya atas nama **Riya Ratnasari (`065124028`)**.
+  - `webgis/about.html`: Solo developer profile hanya atas nama **Rafi Achmad farabi (`065124091`)**.
 - **Step 28**:
   - Audit rahasia & solo lulus (0 string instruktur, 0 Write API Key di `webgis/`, 0 nama mahasiswa lain).
   - Repo dipublikasikan ke `https://github.com/Kenscenezz/webgis-bogor-monitoring` dan diverifikasi live pada `https://kenscenezz.github.io/webgis-bogor-monitoring/` (`index.html`, `maps.html`, `about.html`, seluruh kartu, popup, statistik, dan 6 grafik ThingSpeak berjalan tanpa error JS).

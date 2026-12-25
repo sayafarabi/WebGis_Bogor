@@ -17,7 +17,7 @@ from reportlab.platypus import (
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOTS_DIR = os.path.join(ROOT, "screenshots")
-OUT_PDF = os.path.join(ROOT, "065124028_Riya Ratnasari_GAB A_PresensiSIGP10.pdf")
+OUT_PDF = os.path.join(ROOT, "06512409_Rafi Achmad Farabi_GAB B_PresensiSIGP10.pdf")
 
 
 def scaled_image(path, max_w, max_h):
@@ -66,7 +66,7 @@ def build_pdf():
         topMargin=2.0 * cm,
         bottomMargin=2.0 * cm,
         title="Bukti Presensi Praktikum SIG - P10 (WebGIS)",
-        author="Riya Ratnasari",
+        author="Rafi Achmad Farabi",
     )
 
     styles = {
@@ -109,9 +109,9 @@ def build_pdf():
 
     story.append(Paragraph("Bukti Presensi Praktikum SIG - P10 (WebGIS)", styles["Title"]))
     story.append(Spacer(1, 4 * mm))
-    story.append(Paragraph("Nama : Riya Ratnasari", styles["Meta"]))
-    story.append(Paragraph("NPM : 065124028", styles["Meta"]))
-    story.append(Paragraph("Kelas : GAB A", styles["Meta"]))
+    story.append(Paragraph("Nama : Rafi Achmad Farabi", styles["Meta"]))
+    story.append(Paragraph("NPM : 065124091", styles["Meta"]))
+    story.append(Paragraph("Kelas : GAB B", styles["Meta"]))
     story.append(
         Paragraph(
             'Link WebGIS : <link href="https://kenscenezz.github.io/webgis-bogor-monitoring/">https://kenscenezz.github.io/webgis-bogor-monitoring/</link>',
